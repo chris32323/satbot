@@ -103,6 +103,19 @@
         "London, United Kingdom",
         "Mount St. Helens, USA"
       ]
+    },
+    {
+      "date": "2026-11-29T00:02:37+00:00",
+      "media_id": "18118052836859383",
+      "permalink": "https://www.instagram.com/reel/DgTfz-FAidm/",
+      "location_ids": [
+        "paris",
+        "geiranger"
+      ],
+      "places": [
+        "Paris, France",
+        "Geirangerfjord, Norway"
+      ]
     }
   ],
   "no_coverage": {
