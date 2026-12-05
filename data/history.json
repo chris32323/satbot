@@ -155,6 +155,19 @@
         "Singapore",
         "Whitsunday Islands, Australia"
       ]
+    },
+    {
+      "date": "2026-12-05T01:24:46+00:00",
+      "media_id": "17926832685225341",
+      "permalink": "https://www.instagram.com/reel/DgjF_TMuiI5/",
+      "location_ids": [
+        "manhattan",
+        "lake-constance"
+      ],
+      "places": [
+        "Manhattan, New York, USA",
+        "Lake Constance (Bodensee)"
+      ]
     }
   ],
   "no_coverage": {
