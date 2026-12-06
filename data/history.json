@@ -168,6 +168,19 @@
         "Manhattan, New York, USA",
         "Lake Constance (Bodensee)"
       ]
+    },
+    {
+      "date": "2026-12-06T00:35:13+00:00",
+      "media_id": "18182848855434932",
+      "permalink": "https://www.instagram.com/reel/DgllGuWO2uu/",
+      "location_ids": [
+        "rome",
+        "oresund"
+      ],
+      "places": [
+        "Rome, Italy",
+        "Øresund Bridge (Denmark / Sweden)"
+      ]
     }
   ],
   "no_coverage": {
